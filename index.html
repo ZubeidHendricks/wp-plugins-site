@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WordPress Plugins by Zubeid Hendricks</title>
+<meta name="description" content="12 simple, fast, single-purpose WordPress plugins — free downloads. Duplicate posts, reading time, FAQ schema, redirects, countdowns and more.">
+<link rel="icon" href="assets/icons/faq-accordion-block.png">
+<style>
+  :root{--bg:#0b1020;--card:#141a2e;--line:#243049;--text:#e8edf7;--muted:#9aa6bf}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 40px;text-align:center}
+  header h1{font-size:clamp(30px,6vw,52px);margin:0 0 14px;letter-spacing:-.02em}
+  header p{font-size:18px;color:var(--muted);max-width:620px;margin:0 auto 26px}
+  .pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;color:var(--muted);font-size:14px}
+  .pills span{background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding:20px 0 60px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;
+    display:flex;flex-direction:column;border-top:3px solid var(--accent)}
+  .card-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+  .card-head img{border-radius:12px;flex:0 0 auto}
+  .card-head h3{margin:0;font-size:18px}
+  .cat{color:var(--muted);font-size:13px}
+  .tag{color:#c7d0e4;font-size:14.5px;margin:0 0 16px;flex:1}
+  .meta{margin-bottom:14px}
+  .status{font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;display:inline-block}
+  .status.review{background:#3a2d05;color:#f5c518}
+  .status.live{background:#06371f;color:#34d399}
+  .status.gh{background:#0d2b4a;color:#5fa8ff}
+  .actions{display:flex;gap:10px}
+  .btn{flex:1;text-align:center;text-decoration:none;padding:10px;border-radius:10px;font-weight:600;font-size:14px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  .btn:hover{opacity:.92}
+  .note{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 60px;color:var(--muted)}
+  .note h2{color:var(--text);margin:0 0 10px;font-size:20px}
+  .note code{background:#0b1020;border:1px solid var(--line);padding:2px 7px;border-radius:6px;color:#cdd7ee}
+  footer{border-top:1px solid var(--line);padding:30px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Simple WordPress plugins that do one job well</h1>
+    <p>12 fast, focused, single-purpose plugins — no bloat, no dashboard ads. Free to download and use.</p>
+    <div class="pills">
+      <span>⚡ Lightweight</span><span>🧩 Single-purpose</span><span>🆓 Free core</span><span>🔓 GPL-2.0</span>
+    </div>
+  </header>
+
+  <main class="grid">
+      <article class="card" style="--accent:#2563eb">
+        <div class="card-head">
+          <img src="assets/icons/duplicate-anything.png" alt="Duplicate Anything icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Duplicate Anything</h3>
+            <span class="cat">Admin</span>
+          </div>
+        </div>
+        <p class="tag">One-click clone any post, page or custom post type — taxonomies and custom fields included.</p>
+        <div class="meta"><span class="status review">In review · WordPress.org</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-duplicate-anything/releases/latest/download/duplicate-anything.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-duplicate-anything" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#7c3aed">
+        <div class="card-head">
+          <img src="assets/icons/reading-time-plus.png" alt="Reading Time Plus icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Reading Time Plus</h3>
+            <span class="cat">Content</span>
+          </div>
+        </div>
+        <p class="tag">Accurate “X min read” estimates, automatic or via shortcode. No jQuery.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-reading-time-plus/releases/latest/download/reading-time-plus.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-reading-time-plus" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#0891b2">
+        <div class="card-head">
+          <img src="assets/icons/faq-accordion-block.png" alt="FAQ Accordion icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>FAQ Accordion</h3>
+            <span class="cat">Content / SEO</span>
+          </div>
+        </div>
+        <p class="tag">Collapsible FAQ accordions that auto-output Google FAQ rich-results schema.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-faq-accordion-block/releases/latest/download/faq-accordion-block.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-faq-accordion-block" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#4338ca">
+        <div class="card-head">
+          <img src="assets/icons/redirect-manager.png" alt="Redirect Manager icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Redirect Manager</h3>
+            <span class="cat">SEO / Admin</span>
+          </div>
+        </div>
+        <p class="tag">301/302/410 redirects from one screen, plus automatic 404 logging.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-redirect-manager/releases/latest/download/redirect-manager.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-redirect-manager" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#0f172a">
+        <div class="card-head">
+          <img src="assets/icons/coming-soon-lite.png" alt="Coming Soon & Maintenance icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Coming Soon & Maintenance</h3>
+            <span class="cat">Admin</span>
+          </div>
+        </div>
+        <p class="tag">Branded coming-soon / maintenance page. Admins still see the live site.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-coming-soon-lite/releases/latest/download/coming-soon-lite.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-coming-soon-lite" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#dc2626">
+        <div class="card-head">
+          <img src="assets/icons/disable-comments-clean.png" alt="Disable Comments Clean icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Disable Comments Clean</h3>
+            <span class="cat">Admin</span>
+          </div>
+        </div>
+        <p class="tag">Disable comments & pingbacks site-wide and scrub them from the admin.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-disable-comments-clean/releases/latest/download/disable-comments-clean.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-disable-comments-clean" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#2271b1">
+        <div class="card-head">
+          <img src="assets/icons/slim-announcement-bar.png" alt="Slim Announcement Bar icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Slim Announcement Bar</h3>
+            <span class="cat">Marketing</span>
+          </div>
+        </div>
+        <p class="tag">A dismissible sticky announcement bar for the top of your site. No code.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-slim-announcement-bar/releases/latest/download/slim-announcement-bar.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-slim-announcement-bar" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#128C3E">
+        <div class="card-head">
+          <img src="assets/icons/whatsapp-chat-button.png" alt="WhatsApp Chat Button icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>WhatsApp Chat Button</h3>
+            <span class="cat">Integration</span>
+          </div>
+        </div>
+        <p class="tag">A floating WhatsApp click-to-chat button so visitors message you in one tap.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-whatsapp-chat-button/releases/latest/download/whatsapp-chat-button.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-whatsapp-chat-button" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#ea580c">
+        <div class="card-head">
+          <img src="assets/icons/countdown-timer-block.png" alt="Countdown Timer icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Countdown Timer</h3>
+            <span class="cat">Content</span>
+          </div>
+        </div>
+        <p class="tag">Live countdown timers for launches, sales and events via shortcode.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-countdown-timer-block/releases/latest/download/countdown-timer-block.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-countdown-timer-block" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#b45309">
+        <div class="card-head">
+          <img src="assets/icons/cookie-consent-bar.png" alt="Cookie Consent Bar icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Cookie Consent Bar</h3>
+            <span class="cat">Legal</span>
+          </div>
+        </div>
+        <p class="tag">A lightweight, GDPR-friendly cookie consent banner with remembered choice.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-cookie-consent-bar/releases/latest/download/cookie-consent-bar.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-cookie-consent-bar" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#059669">
+        <div class="card-head">
+          <img src="assets/icons/pricing-table-block.png" alt="Pricing Table icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Pricing Table</h3>
+            <span class="cat">Content</span>
+          </div>
+        </div>
+        <p class="tag">Clean, responsive pricing tables with featured plan highlight, by shortcode.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-pricing-table-block/releases/latest/download/pricing-table-block.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-pricing-table-block" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="card" style="--accent:#db2777">
+        <div class="card-head">
+          <img src="assets/icons/simple-testimonials-slider.png" alt="Simple Testimonials Slider icon" width="56" height="56" loading="lazy">
+          <div>
+            <h3>Simple Testimonials Slider</h3>
+            <span class="cat">Content</span>
+          </div>
+        </div>
+        <p class="tag">Rotating customer testimonials with star ratings. No jQuery.</p>
+        <div class="meta"><span class="status gh">Available now</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/ZubeidHendricks/wp-simple-testimonials-slider/releases/latest/download/simple-testimonials-slider.zip">Download&nbsp;.zip</a>
+          <a class="btn ghost" href="https://github.com/ZubeidHendricks/wp-simple-testimonials-slider" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+  </main>
+
+  <section class="note">
+    <h2>How to install</h2>
+    <p>Download a plugin’s <code>.zip</code>, then in your WordPress admin go to
+    <code>Plugins → Add New → Upload Plugin</code>, choose the file, and activate.
+    Each plugin has its own settings under <code>Settings</code>.</p>
+    <p style="margin-top:12px">Plugins are rolling out to the official WordPress.org directory for one-click
+    install — follow the status badge on each card.</p>
+  </section>
+
+  <footer>
+    Built by <a href="https://github.com/ZubeidHendricks" target="_blank" rel="noopener">Zubeid Hendricks</a>
+    · <a href="https://github.com/ZubeidHendricks/wp-plugin-factory" target="_blank" rel="noopener">wp-plugin-factory</a>
+    · GPL-2.0
+  </footer>
+</div>
+</body>
+</html>
